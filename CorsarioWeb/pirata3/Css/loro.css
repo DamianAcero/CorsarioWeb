@@ -1,0 +1,116 @@
+/* Fuente Pirata */
+@font-face {
+  font-family: 'OldEnglish';
+  src: url('../Fuentes/old_english_boots.ttf') format('truetype');
+}
+
+/* Fondo con textura pirata */
+body {
+  margin: 0;
+  padding: 0;
+  background: url('../Imagenes/Fondo.png') repeat;
+  color: #f0e6d2;
+  font-family: sans-serif;
+}
+
+/* Encabezado */
+.app-header {
+  display: flex;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.85);
+  padding: 10px 20px;
+  border-bottom: 3px solid gold;
+}
+
+.app-header .logo {
+  height: 60px;
+  margin-right: 15px;
+}
+
+.titulo-pirata {
+  font-family: 'OldEnglish', serif;
+  font-size: 2.5em;
+  color: gold;
+}
+
+/* Contenedor principal */
+.contenedor {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 20px;
+  gap: 20px;
+}
+
+/* Lista de canciones */
+.lista-canciones-container {
+  flex: 1 1 300px;
+  background-color: rgba(0, 0, 0, 0.7);
+  padding: 15px;
+  border-radius: 10px;
+  border: 2px solid gold;
+}
+
+.lista-canciones-container h2 {
+  font-family: 'OldEnglish', serif;
+  font-size: 1.8em;
+  color: gold;
+  margin-bottom: 10px;
+}
+
+#lista-canciones {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#lista-canciones li {
+  padding: 8px;
+  margin-bottom: 5px;
+  background-color: rgba(255, 215, 0, 0.1);
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background 0.3s;
+}
+
+#lista-canciones li:hover {
+  background-color: rgba(255, 215, 0, 0.3);
+}
+
+/* Reproductor */
+.reproductor-container {
+  flex: 1 1 300px;
+  background-color: rgba(0, 0, 0, 0.7);
+  padding: 15px;
+  border-radius: 10px;
+  border: 2px solid gold;
+}
+
+.reproductor-container h2 {
+  font-family: 'OldEnglish', serif;
+  font-size: 1.8em;
+  color: gold;
+  margin-bottom: 10px;
+}
+
+audio {
+  width: 100%;
+  outline: none;
+  border-radius: 5px;
+}
+
+/* Footer */
+.footer-pirata {
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0.85);
+  color: gold;
+  padding: 10px;
+  margin-top: 20px;
+  border-top: 3px solid gold;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .contenedor {
+    flex-direction: column;
+  }
+}

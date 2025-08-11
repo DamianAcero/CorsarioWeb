@@ -1,0 +1,157 @@
+/* Fuente estilo pirata */
+@font-face {
+  font-family: 'OldEnglish';
+  src: url('../Fonts/Old_Englished_Boots.ttf') format('truetype');
+}
+
+/* Fondo pirata */
+body {
+  background-image: url('../Imagenes/Fondo.png');
+  background-size: cover;
+  background-repeat: repeat;
+  background-attachment: fixed;
+  color: #f4e1c1;
+  margin: 0;
+  padding: 0;
+}
+
+/* Encabezados */
+h1, h2 {
+  font-family: 'OldEnglish', serif;
+  text-align: center;
+  text-shadow: 2px 2px 5px #000;
+}
+
+.centrado {
+  text-align: center;
+}
+
+/* Listas y navegación */
+nav ul {
+  font-family: sans-serif;
+  font-size: 1rem;
+  list-style: none;
+  padding: 0;
+  margin: 0 auto;
+  max-width: 200px;
+}
+
+nav ul li {
+  padding: 8px 12px;
+  background-color: rgba(0, 0, 0, 0.5);
+  margin: 5px 0;
+  border-radius: 5px;
+  cursor: pointer;
+  text-align: center;
+}
+
+nav ul li:hover {
+  background-color: rgba(255, 215, 0, 0.4);
+}
+
+/* Imágenes */
+.logo {
+  max-width: 150px;
+  display: block;
+  margin: 0 auto;
+}
+
+.separador {
+  display: block;
+  margin: 10px auto;
+  width: 80%;
+  max-width: 400px;
+}
+
+.icono {
+  display: block;
+  margin: 10px auto;
+  width: 100px;
+}
+
+/* Reproductores con marco pirata */
+.reproductor {
+  display: block;
+  margin: 15px auto;
+  max-width: 90%;
+  border: 5px solid #8B4513;
+  border-radius: 10px;
+  box-shadow: 0 0 15px #000;
+}
+
+/* Submenús ocultos con animación */
+.submenu {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  list-style: none;
+  padding-left: 15px;
+  margin: 5px 0;
+  background-color: rgba(0, 0, 0, 0.4);
+  border-radius: 5px;
+  transition: max-height 0.4s ease-out, opacity 0.4s ease-out;
+}
+
+.submenu.visible {
+  max-height: 500px;
+  opacity: 1;
+}
+
+.submenu li {
+  padding: 5px;
+  font-family: sans-serif;
+  cursor: pointer;
+}
+
+.submenu li:hover {
+  background-color: rgba(255, 215, 0, 0.3);
+}
+
+/* Caja de búsqueda */
+#busqueda-box {
+  margin: 10px auto;
+  text-align: center;
+}
+
+#busqueda-box input {
+  padding: 5px;
+  border-radius: 5px;
+  border: none;
+}
+
+#busqueda-box button {
+  padding: 5px 10px;
+  border: none;
+  background-color: #8B4513;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#busqueda-box button:hover {
+  background-color: #A0522D;
+}
+
+.busqueda-oculta {
+  display: none;
+}
+
+/* Footer */
+.footer-pirata {
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0.85);
+  color: gold;
+  padding: 10px;
+  margin-top: 20px;
+  border-top: 3px solid gold;
+}
+
+/* Responsivo */
+@media (max-width: 600px) {
+  .icono {
+    width: 80px;
+  }
+  nav ul {
+    max-width: 150px;
+  }
+}

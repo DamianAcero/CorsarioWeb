@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="Css/MisEstilos.css"/>
+  <title>Tu Servidor Multimedia</title>
+</head>
+<body>
+  <div class="app">
+    
+    <header class="app-header">
+      <img src="Imagenes/CorsarioAzul.png" alt="Corsario Banana" class="logo">
+    </header>
+
+    <img src="Imagenes/Separador.png" alt="Separador" class="separador">
+ 
+    <h2 class="centrado">MÚSICA</h2>
+    <img class="icono icono-musica" src="Imagenes/LoroMusica.png" alt="Icono de música">
+    
+    <nav>
+      <ul>
+        <li class="menu-item">
+          Tendencias
+          <ul class="submenu">
+            <li>Top 10</li>
+            <li>Novedades</li>
+            <li>Más escuchadas</li>
+          </ul>
+        </li>
+        <li class="menu-item">
+          Géneros
+          <ul class="submenu">
+            <li>Rock</li>
+            <li>Pop</li>
+            <li>Reggaetón</li>
+          </ul>
+        </li>
+        <li class="menu-item">
+          Artistas
+          <ul class="submenu">
+            <li>Shakira</li>
+            <li>Coldplay</li>
+            <li>Bad Bunny</li>
+          </ul>
+        </li>
+        <li id="busqueda-btn">Búsqueda</li>
+      </ul>
+    </nav>
+
+    <!-- Cuadro de búsqueda oculto por defecto -->
+    <div id="busqueda-box" class="busqueda-oculta">
+      <input type="text" placeholder="Buscar canción..." id="busqueda-input">
+      <button id="buscar-btn">Buscar</button>
+    </div>
+
+    <audio controls class="reproductor">
+      <source src="Musica/WeAreYourFriendsHD.mp3" type="audio/mpeg">
+      Tu navegador no soporta audio.
+    </audio>
+
+    <h2 class="centrado">VÍDEOS</h2>
+    <img class="icono icono-video" src="Imagenes/Claqueta.png" alt="Icono de video">
+    
+    <video class="reproductor" controls>
+      <source src="Videos/TheKungFuRobot.mp4" type="video/mp4">
+      Tu navegador no soporta video.
+    </video>
+
+  </div>
+  
+  <footer class="footer-pirata">
+    <p>⚓ Corsario Banana - Servidor Multimedia ⚓</p>
+  </footer>
+
+  <script src="Js/menu.js"></script>
+</body>
+</html>
